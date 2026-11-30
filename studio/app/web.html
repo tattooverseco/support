@@ -581,9 +581,9 @@ window.BILLING = {
   /* Web'de havale/EFT (yalnızca web; mobil uygulamada gösterilmez). Dekontlar e-postaya gelir, üyeliği yönetici açar. */
   havale: { name: 'Odena Bilişim Teknolojileri Limited Şirketi', iban: 'TR60 0015 7000 0000 0206 6378 47', bank: 'Enpara Bank A.Ş.', mail: 'info@odenaverse.com' },
   enabled: true,
-  // iOS'ta mağazadan satın alınır; web'de iPhone'dan alınmış abonelik (sunucudaki billing) gerekir. Android, Play Billing hazır olunca eklenecek.
-  platforms: ['ios', 'web'],
-  keys: { ios: 'appl_CmOZExStFQDsAmzCedWJzdsKtzy', android: '' },
+  // iOS'ta App Store'dan, Android'de Google Play'den satın alınır; web'de uygulamadan alınmış abonelik (sunucudaki billing) gerekir.
+  platforms: ['ios', 'android', 'web'],
+  keys: { ios: 'appl_CmOZExStFQDsAmzCedWJzdsKtzy', android: 'goog_PRAsOhfifNNpxiQonlDFGByciZQ' },
   entitlements: { starter: 'starter', pro: 'pro' },
   starterCustomerLimit: 100,
   /* Kapanış teklifi (ücretsiz müşteri sınırı dolunca açılan ödeme ekranını abone olmadan kapatana; Başlangıç Aylık, ilk 3 ay %20). Mağazada tanımlı değilse hiç gösterilmez.
@@ -2403,7 +2403,7 @@ const XTRA3={
 'İşleniyor…':["Processing…","Wird verarbeitet…","Procesando…","Traitement…","Elaborazione…","Processando…","Bezig…"],
 'Mevcut planın':["Your current plan","Dein aktueller Tarif","Tu plan actual","Ton offre actuelle","Il tuo piano attuale","Seu plano atual","Je huidige abonnement"],
 'Abone ol':["Subscribe","Abonnieren","Suscribirse","S'abonner","Abbonati","Assinar","Abonneren"],
-"Abonelik yalnızca mobil uygulamadan alınabilir. Uygulamayı App Store'dan indirip aynı hesapla giriş yap.":["Subscriptions are only available in the mobile app. Download it from the App Store or Google Play and sign in with the same account.","Abos gibt es nur in der mobilen App. Lade sie im App Store oder bei Google Play herunter und melde dich mit demselben Konto an.","La suscripción solo está disponible en la app móvil. Descárgala del App Store o Google Play e inicia sesión con la misma cuenta.","L'abonnement n'est disponible que dans l'application mobile. Télécharge-la sur l'App Store ou Google Play et connecte-toi avec le même compte.","L'abbonamento è disponibile solo nell'app mobile. Scaricala dall'App Store o da Google Play e accedi con lo stesso account.","A assinatura só está disponível no app. Baixe na App Store ou no Google Play e entre com a mesma conta.","Een abonnement kan alleen in de mobiele app. Download hem in de App Store of Google Play en log in met hetzelfde account."],
+"Abonelik yalnızca mobil uygulamadan alınabilir. Uygulamayı App Store'dan veya Google Play'den indirip aynı hesapla giriş yap.":["Subscriptions are only available in the mobile app. Download it from the App Store or Google Play and sign in with the same account.","Abos gibt es nur in der mobilen App. Lade sie im App Store oder bei Google Play herunter und melde dich mit demselben Konto an.","La suscripción solo está disponible en la app móvil. Descárgala del App Store o Google Play e inicia sesión con la misma cuenta.","L'abonnement n'est disponible que dans l'application mobile. Télécharge-la sur l'App Store ou Google Play et connecte-toi avec le même compte.","L'abbonamento è disponibile solo nell'app mobile. Scaricala dall'App Store o da Google Play e accedi con lo stesso account.","A assinatura só está disponível no app. Baixe na App Store ou no Google Play e entre com a mesma conta.","Een abonnement kan alleen in de mobiele app. Download hem in de App Store of Google Play en log in met hetzelfde account."],
 'Ücretsiz deneme bitince, iptal etmezsen seçtiğin planın ücreti mağaza hesabından alınır. Abonelik her dönem sonunda otomatik yenilenir; mağaza hesabının abonelik ayarlarından istediğin zaman iptal edebilirsin. Deneme süresinde iptal edersen ücret alınmaz.':["When the free trial ends, the price of the selected plan is charged to your store account unless you cancel. The subscription renews automatically at the end of each period; you can cancel anytime in your store account's subscription settings. If you cancel during the trial, you won't be charged.","Nach Ende der kostenlosen Testphase wird der Preis des gewählten Tarifs über dein Store-Konto abgebucht, sofern du nicht kündigst. Das Abo verlängert sich am Ende jedes Zeitraums automatisch; du kannst es jederzeit in den Abo-Einstellungen deines Store-Kontos kündigen. Kündigst du während der Testphase, wird nichts berechnet.","Al terminar la prueba gratuita, se cobrará el precio del plan elegido en tu cuenta de la tienda si no cancelas. La suscripción se renueva automáticamente al final de cada periodo; puedes cancelarla cuando quieras en los ajustes de suscripciones de tu cuenta. Si cancelas durante la prueba, no se te cobrará.","À la fin de l'essai gratuit, le prix de l'offre choisie est prélevé sur ton compte du store, sauf si tu résilies. L'abonnement se renouvelle automatiquement à la fin de chaque période ; tu peux le résilier à tout moment dans les réglages d'abonnement de ton compte. Si tu résilies pendant l'essai, rien n'est facturé.","Al termine della prova gratuita, il prezzo del piano scelto viene addebitato sul tuo account dello store, salvo disdetta. L'abbonamento si rinnova automaticamente alla fine di ogni periodo; puoi disdirlo in qualsiasi momento dalle impostazioni abbonamenti del tuo account. Se disdici durante la prova, non ti verrà addebitato nulla.","Ao fim do teste grátis, o valor do plano escolhido é cobrado na sua conta da loja, a menos que você cancele. A assinatura renova automaticamente ao fim de cada período; você pode cancelar quando quiser nas configurações de assinatura da sua conta. Se cancelar durante o teste, nada será cobrado.","Na afloop van de gratis proefperiode wordt de prijs van het gekozen abonnement via je store-account afgeschreven, tenzij je opzegt. Het abonnement verlengt automatisch aan het einde van elke periode; je kunt altijd opzeggen in de abonnementsinstellingen van je account. Zeg je op tijdens de proefperiode, dan betaal je niets."],
 'Satın alımları geri yükle':["Restore purchases","Käufe wiederherstellen","Restaurar compras","Restaurer les achats","Ripristina acquisti","Restaurar compras","Aankopen herstellen"],
 'Kullanım şartları':["Terms of use","Nutzungsbedingungen","Condiciones de uso","Conditions d'utilisation","Termini di utilizzo","Termos de uso","Gebruiksvoorwaarden"],
@@ -2624,7 +2624,7 @@ const isPro=()=>PUBLIC_MODE||tier()==='pro';
    Pro özellikleri (herhangi bir planda açık): Belma, Kasa sekmesi (raporlar, hakediş, dışa aktarma), sınırsız ekip, piercing.
    Sınır başta gösterilmez; 45'te bir kez uyarılır, dolunca ödeme ekranı açılır. Eski kayıtlar hiç kilitlenmez. */
 const FREE_CUST=50,FREE_STAFF=2;
-const freeTier=()=>BILL_ON&&!PUBLIC_MODE&&!!NP()&&!tier(); /* web'de (mağaza yok) kapı kapatılamaz ödeme ekranıdır */
+const freeTier=()=>BILL_ON&&!PUBLIC_MODE&&!tier(); /* aboneliksiz kullanıcı (mobil ve web) ücretsiz pakette: sınır dolunca / kilitli özellikte ödeme ekranı */
 const custLimit=()=>{const t=tier();return t==='pro'||!BILL_ON?Infinity:t==='starter'?(+BILL.starterCustomerLimit||100):FREE_CUST+(+((BL.ref||{}).bonusCust)||0)};
 const custUsed=()=>S.customers.filter(c=>!c._s).length+S.appts.filter(p=>p.quick&&!p._s&&!cust(p.customerId)).length;
 /* conv: hızlı randevu müşteriye çevriliyor (sayı değişmez) */
@@ -2657,8 +2657,8 @@ async function billingBoot(uid){if(!BILL_ON)return;const np=NP();
   BL.ready=true;billingCheck();if(exitDue()&&!BL.el&&!document.querySelector('.obox'))setTimeout(()=>{if(exitDue()&&!BL.el&&!document.querySelector('.obox,.sheet'))paywall({exit:true})},1200)}
 function billingReset(){BL.info=null;BL.cloud=null;BL.off=null;BL.ready=!BILL_ON;paywallClose();const np=NP();if(np)np.logOut().catch(()=>{})}
 function billingCheck(){if(!BILL_ON||!BL.ready)return;const t=tier();
-  /* web'de üyelik zorunlu (kapatılamaz ödeme ekranı); mobilde aboneliksiz kullanıcı ücretsiz pakette devam eder */
-  if(!t){if(!NP()&&!(BL.el&&BL.hard))paywall({hard:true})}else if(BL.el&&BL.hard){paywallClose();render()}}
+  /* aboneliksiz kullanıcı mobilde ve web'de ücretsiz pakette devam eder; üyelik açılınca eski kapatılamaz ekran (varsa) kapanır */
+  if(t&&BL.el&&BL.hard){paywallClose();render()}}
 async function loadOfferings(){const np=NP();if(!np)return null;if(BL.off)return BL.off;const o=await np.offerings();BL.offAll=(o&&o.all)||{};BL.off=(o&&(o.current||(o.all&&o.all.default)))||null;
   /* deneme hakkı: daha önce denemeyi kullanmışa "14 gün ücretsiz dene" yazılmaz (iOS; 1 = uygun değil) */
   if(BL.off&&np.introEligibility){try{BL.elig=await np.introEligibility((BL.off.availablePackages||[]).map(p=>p.product&&p.product.identifier).filter(Boolean))}catch(_){}}
@@ -2775,7 +2775,7 @@ function paywall(o={}){
       <div class="err" id="pw-err">${err}</div>
       ${np?`<button class="btn block" data-pw="buy" ${busy||loading||(cur===plan)?'disabled':''}>${busy?'İşleniyor…':cur===plan?'Mevcut planın':td&&!cur?`${td} gün ücretsiz dene`:'Abone ol'}</button>`
         :BILL_PLAT==='web'&&HAV&&CLOUD&&CL.uid?havPanel(plan,BL.per,pwPrice(off,plan,BL.per))
-        :`<p class="pw-note">Abonelik yalnızca mobil uygulamadan alınabilir. Uygulamayı App Store'dan indirip aynı hesapla giriş yap.</p>`}
+        :`<p class="pw-note">Abonelik yalnızca mobil uygulamadan alınabilir. Uygulamayı App Store'dan veya Google Play'den indirip aynı hesapla giriş yap.</p>`}
       ${!np&&BILL_PLAT==='web'&&HAV?`<p class="muted pw-legal">Havale ile alınan üyelik otomatik yenilenmez; süre bitmeden yeniden ödeme yaparak uzatabilirsin. Mobil uygulamadan aldığın abonelik de bu hesapla web'de geçerlidir.</p>`:`<p class="muted pw-legal">Ücretsiz deneme bitince, iptal etmezsen seçtiğin planın ücreti mağaza hesabından alınır. Abonelik her dönem sonunda otomatik yenilenir; mağaza hesabının abonelik ayarlarından istediğin zaman iptal edebilirsin. Deneme süresinde iptal edersen ücret alınmaz.</p>`}
       ${np&&np.canRedeem?`<div class="row" style="justify-content:center"><button type="button" class="linkbtn" data-pw="code" style="font-weight:600">İndirim kodum var</button></div>`:''}
       ${links()}
