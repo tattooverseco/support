@@ -379,6 +379,17 @@ a.btn{text-decoration:none}
 .pw-tag{display:inline-block;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--gold);font-size:11px;font-weight:700;vertical-align:middle}
 .pw-note{margin:0;padding:10px 12px;border-radius:12px;background:var(--raise);border:1px solid var(--line);font-size:14px}
 .pw-legal{margin:0;font-size:11.5px;line-height:1.45}
+.pw-trial{margin:2px 0 0;display:inline-flex;align-items:center;gap:8px;align-self:center;padding:9px 16px;border-radius:999px;background:color-mix(in srgb,var(--green) 16%,transparent);color:var(--green);font-weight:700;font-size:16px}
+.pw-trial svg{width:19px;height:19px;flex:none}
+.pw-free{display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:var(--r);border:1.5px dashed var(--line);background:var(--raise)}
+.pw-free-t{font-family:var(--f-display);font-size:18px}
+.pw-free ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+.pw-free li{display:flex;gap:8px;align-items:flex-start}.pw-free li svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--green)}
+.pro-pill{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--gold) 55%,transparent);background:color-mix(in srgb,var(--gold) 16%,transparent);color:var(--fg);font:inherit;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.pro-pill svg{width:17px;height:17px;color:var(--gold);flex:none}
+.pro-pill .pp-s{display:none}
+@media (max-width:430px){.pro-pill{padding:0 11px}.pro-pill .pp-l{display:none}.pro-pill .pp-s{display:inline}}
+.lockv-free{margin:0;display:flex;gap:8px;align-items:center;justify-content:center;font-size:14px;color:var(--green);font-weight:600}.lockv-free svg{width:16px;height:16px;flex:none}
 .pw-links{gap:14px;flex-wrap:wrap;justify-content:center;font-size:13px}
 #pw-per button{display:flex;align-items:center;justify-content:center;gap:6px}
 .au-apple{background:var(--fg);color:var(--bg);border-color:var(--fg)}
@@ -2328,6 +2339,11 @@ const XTRA2={
 'Teklif bulunamadı':["Quote not found","Angebot nicht gefunden","Presupuesto no encontrado","Devis introuvable","Preventivo non trovato","Orçamento não encontrado","Offerte niet gevonden"],
 'Link hatalı ya da teklif silinmiş olabilir.':["The link may be wrong or the quote may have been deleted.","Der Link ist möglicherweise falsch oder das Angebot wurde gelöscht.","Puede que el enlace sea incorrecto o que el presupuesto se haya borrado.","Le lien est peut-être erroné ou le devis a été supprimé.","Il link potrebbe essere errato o il preventivo è stato eliminato.","O link pode estar errado ou o orçamento foi excluído.","De link klopt misschien niet of de offerte is verwijderd."],
 'Sayfa bulunamadı':["Page not found","Seite nicht gefunden","Página no encontrada","Page introuvable","Pagina non trovata","Página não encontrada","Pagina niet gevonden"],
+'Hesabın onaylandı':["Your account is confirmed","Dein Konto ist bestätigt","Tu cuenta está confirmada","Ton compte est confirmé","Il tuo account è confermato","Sua conta foi confirmada","Je account is bevestigd"],
+'Uygulamaya dönüp e-posta adresin ve şifrenle giriş yapabilirsin.':["Go back to the app and sign in with your email and password.","Kehre zur App zurück und melde dich mit deiner E-Mail-Adresse und deinem Passwort an.","Vuelve a la app e inicia sesión con tu correo y tu contraseña.","Retourne dans l'app et connecte-toi avec ton e-mail et ton mot de passe.","Torna all'app e accedi con la tua email e la tua password.","Volte ao app e entre com seu e-mail e sua senha.","Ga terug naar de app en log in met je e-mailadres en wachtwoord."],
+'Bağlantı geçersiz':["Invalid link","Ungültiger Link","Enlace no válido","Lien invalide","Link non valido","Link inválido","Ongeldige link"],
+'Bu bağlantı geçersiz ya da süresi dolmuş. Uygulamaya giriş yaparak yenisini isteyebilirsin.':["This link is invalid or has expired. Sign in to the app to request a new one.","Dieser Link ist ungültig oder abgelaufen. Melde dich in der App an, um einen neuen anzufordern.","Este enlace no es válido o ha caducado. Inicia sesión en la app para pedir uno nuevo.","Ce lien est invalide ou a expiré. Connecte-toi à l'app pour en demander un nouveau.","Questo link non è valido o è scaduto. Accedi all'app per richiederne uno nuovo.","Este link é inválido ou expirou. Entre no app para pedir um novo.","Deze link is ongeldig of verlopen. Log in op de app om een nieuwe aan te vragen."],
+'Uygulamayı incele':["See the app","App ansehen","Ver la app","Découvrir l'app","Scopri l'app","Conhecer o app","Bekijk de app"],
 'Sanatçı bulunamadı':["Artist not found","Künstler nicht gefunden","Artista no encontrado","Artiste introuvable","Artista non trovato","Artista não encontrado","Artiest niet gevonden"],
 'Link hatalı olabilir. Sanatçıdan linki tekrar iste.':["The link may be wrong. Ask the artist to send it again.","Der Link ist möglicherweise falsch. Bitte den Künstler, ihn erneut zu schicken.","Puede que el enlace sea incorrecto. Pide al artista que te lo vuelva a enviar.","Le lien est peut-être erroné. Demande à l'artiste de te le renvoyer.","Il link potrebbe essere errato. Chiedi all'artista di inviartelo di nuovo.","O link pode estar errado. Peça ao artista para enviar de novo.","De link klopt misschien niet. Vraag de artiest hem opnieuw te sturen."],
 'Sayfa yüklenemedi':["The page couldn't be loaded","Die Seite konnte nicht geladen werden","No se pudo cargar la página","La page n'a pas pu être chargée","Impossibile caricare la pagina","Não foi possível carregar a página","De pagina kon niet worden geladen"],
@@ -2422,6 +2438,13 @@ const XTRA3={
 'Etkin üyelik yok':["No active subscription","Kein aktives Abo","Sin suscripción activa","Aucun abonnement actif","Nessun abbonamento attivo","Nenhuma assinatura ativa","Geen actief abonnement"],
 'Deneme':["Trial","Testphase","Prueba","Essai","Prova","Teste","Proef"],
 "Pro'ya geç":["Upgrade to Pro","Zu Pro wechseln","Pasar a Pro","Passer à Pro","Passa a Pro","Mudar para Pro","Overstappen naar Pro"],
+'Takvim, müşteriler ve adisyon ücretsiz kullanımında açık.':["Calendar, clients and tabs stay open in free use.","Kalender, Kunden und Rechnungen bleiben in der kostenlosen Nutzung offen.","El calendario, los clientes y las cuentas siguen abiertos en el uso gratuito.","L'agenda, les clients et les notes restent ouverts en utilisation gratuite.","Calendario, clienti e conti restano aperti nell'uso gratuito.","Agenda, clientes e comandas continuam abertos no uso gratuito.","Agenda, klanten en rekeningen blijven open bij gratis gebruik."],
+'Ücretsiz bölümlere dön':["Back to free sections","Zurück zu den kostenlosen Bereichen","Volver a las secciones gratuitas","Retour aux sections gratuites","Torna alle sezioni gratuite","Voltar às seções gratuitas","Terug naar de gratis onderdelen"],
+'Şimdilik ücretsiz kullan':["Use it free for now","Vorerst kostenlos nutzen","Usar gratis por ahora","Utiliser gratuitement pour l'instant","Usa gratis per ora","Usar grátis por enquanto","Voorlopig gratis gebruiken"],
+'Ücretsiz kullanım':["Free use","Kostenlose Nutzung","Uso gratuito","Utilisation gratuite","Uso gratuito","Uso gratuito","Gratis gebruik"],
+'Sahip ve bir sanatçı':["Owner and one artist","Inhaber und ein Artist","Propietario y un artista","Propriétaire et un artiste","Titolare e un artista","Dono e um artista","Eigenaar en één artiest"],
+'Randevu, müşteri ve adisyon':["Appointments, clients and tabs","Termine, Kunden und Rechnungen","Citas, clientes y cuentas","Rendez-vous, clients et notes","Appuntamenti, clienti e conti","Agendamentos, clientes e comandas","Afspraken, klanten en rekeningen"],
+'Abonelik sonra da alınabilir, kayıtların yerinde kalır.':["You can subscribe here any time; your records stay in place.","Du kannst hier jederzeit ein Abo abschließen, deine Einträge bleiben erhalten.","Puedes suscribirte aquí cuando quieras; tus registros se mantienen.","Tu peux t'abonner ici à tout moment, tes données restent en place.","Puoi abbonarti qui quando vuoi, i tuoi dati restano al loro posto.","Você pode assinar aqui quando quiser; seus registros continuam no lugar.","Je kunt hier altijd een abonnement nemen; je gegevens blijven bewaard."],
 'Planları gör':["See plans","Tarife ansehen","Ver planes","Voir les offres","Vedi i piani","Ver planos","Abonnementen bekijken"],
 'Aboneliği yönet':["Manage subscription","Abo verwalten","Gestionar suscripción","Gérer l'abonnement","Gestisci abbonamento","Gerenciar assinatura","Abonnement beheren"],
 'Bu sanatçı şu an talep kabul etmiyor.':["This artist isn't accepting requests right now.","Diese:r Künstler:in nimmt gerade keine Anfragen an.","Este artista no acepta solicitudes en este momento.","Cet artiste n'accepte pas de demandes pour le moment.","Questo artista al momento non accetta richieste.","Este artista não está aceitando solicitações no momento.","Deze artiest neemt momenteel geen aanvragen aan."],
@@ -2759,14 +2782,20 @@ function paywall(o={}){
       <div class="row" style="justify-content:center"><button type="button" class="linkbtn" data-pw="sv-skip" style="font-weight:500">Geç</button></div></div></div>`};
   const draw=()=>{if(mode==='survey')return drawSurvey();if(mode==='exit'&&xo)return drawExit();
     if(mode==='wait'){el.innerHTML=`<div class="pub-scroll"><div class="pub-in" style="max-width:460px;gap:16px"><header class="pub-head"><div class="wordmark" style="font-size:min(var(--logo-size),7vw)">${wmark()}</div></header><p class="muted" style="margin:0;text-align:center">Fiyat bilgisi mağazadan alınıyor…</p></div></div>`;return}
-    const td=pwTrial(off,plan,BL.per),cur=tier();
+    const webHav=!np&&BILL_PLAT==='web'&&!!HAV; /* havale ile web üyeliğinde deneme süresi yok */
+    const td=webHav?0:pwTrial(off,plan,BL.per),cur=tier();
+    const freeBox=!cur&&!BL.hard?`<div class="pw-free"><b class="pw-free-t">Ücretsiz kullanım</b>
+        <ul><li>${I.check}<span>${custLimit()} müşteriye kadar</span></li><li>${I.check}<span>Sahip ve bir sanatçı</span></li><li>${I.check}<span>Randevu, müşteri ve adisyon</span></li></ul>
+        <button type="button" class="btn ghost block" data-pw="free">Şimdilik ücretsiz kullan</button>
+        <p class="muted" style="margin:0;font-size:12.5px;text-align:center">Abonelik sonra da alınabilir, kayıtların yerinde kalır.</p></div>`:'';
     el.innerHTML=`<div class="pub-scroll"><div class="pub-in" style="max-width:460px;gap:16px">
       ${BL.hard?'':`<div class="row" style="justify-content:flex-end;margin-bottom:-12px"><button class="iconbtn" data-pw="close" aria-label="Kapat">${I.x}</button></div>`}
       <header class="pub-head"><div class="wordmark" style="font-size:min(var(--logo-size),7vw)">${wmark()}</div><h1>Planını seç</h1>
-        ${td?`<p class="muted" style="margin:0">Abonelikle başla, ilk ${td} gün ücretsiz.</p>`:''}</header>
+        ${td?`<p class="pw-trial">${I.gift}<span>Abonelikle başla, ilk ${td} gün ücretsiz.</span></p>`:''}</header>
       ${o.reason==='cust'?(tier()==='starter'?`<p class="pw-note">Başlangıç planında en fazla ${lim} müşteri kaydedebilirsin.</p>`:pwEarned()):RN[o.reason]?`<p class="pw-note">${RN[o.reason]}</p>`:''}
       <div class="seg" id="pw-per" role="group"><button type="button" data-per="m" aria-pressed="${BL.per==='m'}">Aylık</button><button type="button" data-per="y" aria-pressed="${BL.per==='y'}">Yıllık <span class="pw-tag">Daha avantajlı</span></button></div>
       <div class="pw-plans">${card('starter')}${card('pro')}</div>
+      ${webHav?freeBox:''}
       ${td&&!cur?`<ol class="pw-tl" aria-label="Deneme takvimi">
         <li><b>Bugün</b><span>Tüm özellikler açılır, bugün hiçbir ücret ödemezsin.</span></li>
         <li><b>Deneme bitince</b><span>Abonelik başlar. Ondan önce istediğin an iptal edebilirsin, ücret alınmaz.</span></li></ol>`:''}
@@ -2777,6 +2806,7 @@ function paywall(o={}){
         :BILL_PLAT==='web'&&HAV&&CLOUD&&CL.uid?havPanel(plan,BL.per,pwPrice(off,plan,BL.per))
         :`<p class="pw-note">Abonelik yalnızca mobil uygulamadan alınabilir. Uygulamayı App Store'dan veya Google Play'den indirip aynı hesapla giriş yap.</p>`}
       ${!np&&BILL_PLAT==='web'&&HAV?`<p class="muted pw-legal">Havale ile alınan üyelik otomatik yenilenmez; süre bitmeden yeniden ödeme yaparak uzatabilirsin. Mobil uygulamadan aldığın abonelik de bu hesapla web'de geçerlidir.</p>`:`<p class="muted pw-legal">Ücretsiz deneme bitince, iptal etmezsen seçtiğin planın ücreti mağaza hesabından alınır. Abonelik her dönem sonunda otomatik yenilenir; mağaza hesabının abonelik ayarlarından istediğin zaman iptal edebilirsin. Deneme süresinde iptal edersen ücret alınmaz.</p>`}
+      ${webHav?'':freeBox}
       ${np&&np.canRedeem?`<div class="row" style="justify-content:center"><button type="button" class="linkbtn" data-pw="code" style="font-weight:600">İndirim kodum var</button></div>`:''}
       ${links()}
       ${BL.hard&&CLOUD?`<div class="row" style="justify-content:center"><button type="button" class="linkbtn" data-pw="signout" style="font-weight:500">Çıkış yap</button></div>`:''}
@@ -2795,6 +2825,7 @@ function paywall(o={}){
     const pr=e.target.closest('[data-per]');if(pr){BL.per=pr.dataset.per;draw();return}
     const b=e.target.closest('[data-pw]');if(!b||busy)return;const a=b.dataset.pw;
     if(a==='close'){track('paywall_close');if(xo&&o.reason==='cust'&&!xoSeen&&!tier()&&!S.profile.xoNo){xoSeen=true;track('exit_view',{kind:xo.kind});setMode('exit');err='';draw();return}paywallClose();return}
+    if(a==='free'){track('paywall_free',{reason:o.reason||''});paywallClose();if(o.reason==='kasa'&&ui.tab==='muhasebe'){ui.tab='takvim';render()}return}
     if(a==='xo-plans'){track('exit_plans');setMode('plans');err='';draw();return}
     if(a==='xo-no'){track('exit_decline');S.profile.xoNo=Date.now();save();setMode('survey');err='';draw();return}
     if(a==='sv-skip'){track('exit_reason',{r:'skip'});paywallClose();return}
@@ -3033,6 +3064,7 @@ function appbar(){
     <div class="row" style="gap:6px;flex:none">${voiceBtn()}${PUBLINKS?`<button class="me" data-act="req-inbox" aria-label="Talepler${n?', '+n+' yeni':''}">${I.inbox}${n?`<span class="badge">${n}</span>`:''}</button>`:''}
     ${voiceBtn()?'':`<button class="me" data-act="theme" aria-label="${S.profile.theme==='dark'?'Gündüz temasına geç':'Gece temasına geç'}">${S.profile.theme==='dark'?I.sun:I.moon}</button>`}
     ${loginOn()&&meS()?`<button class="me" data-act="who" aria-label="Kullanıcı: ${esc(meS().name)}"><span class="av" style="--c:${meS().color||'var(--dim)'};width:30px;height:30px;font-size:12px">${esc(initials(meS().name))}</span></button>`:''}
+    ${freeTier()&&BL.ready&&(!loginOn()||can('kasa'))?`<button class="pro-pill" data-act="plans" aria-label="Pro'ya geç">${I.star}<span class="pp-l">Pro'ya geç</span><span class="pp-s" data-notr>Pro</span></button>`:''}
     <button class="me" data-act="settings" aria-label="Ayarlar">${I.gear}</button></div></header>`;
 }
 function voiceBtn(){if(PUBLIC_MODE||LANG!=='tr'||!VOICE.supported())return '';const st=VOICE.state();
@@ -3135,7 +3167,9 @@ function vLocked(){return `<section class="panel pad stack lockv" style="margin-
   <div class="lockv-ic">${I.lock||I.chart}</div><h2 style="margin:0;font-size:21px">Kasa ve muhasebe Pro'da</h2>
   <p class="muted" style="margin:0;max-width:380px">Aylık ciro, giderler, sanatçı hakedişleri, ödeme şekline göre dağılım ve dışa aktarma bu bölümde.</p>
   <ul class="lockv-l">${['Gün, ay ve yıl raporları','Sanatçı payları ve stüdyoya kalan','Gider takibi ve net kâr','Excel (CSV) dışa aktarma'].map(x=>`<li>${I.check}<span>${x}</span></li>`).join('')}</ul>
-  <button class="btn" data-act="plans" data-r="kasa">Tüm özellikleri aç</button></section>`}
+  <p class="lockv-free">${I.check}<span>Takvim, müşteriler ve adisyon ücretsiz kullanımında açık.</span></p>
+  <div class="row" style="gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn" data-act="plans" data-r="kasa">Tüm özellikleri aç</button>
+  <button class="btn ghost" data-act="go-tab" data-tab="takvim">Ücretsiz bölümlere dön</button></div></section>`}
 function vHakedis(){
   const [f,t,label]=range(),T=totals(f,t),my=T.ss.filter(x=>x.a.staffId===ui.me),x=meS();
   const ciro=my.reduce((s,y)=>s+(+y.s.amount||0),0),hk=my.reduce((s,y)=>s+y.mine,0),pd=(S.payouts||[]).filter(p=>p.staffId===ui.me&&p.date>=f&&p.date<=t).reduce((s,p)=>s+(+p.amount||0),0);
@@ -5162,6 +5196,7 @@ document.addEventListener('click',e=>{
       if(navigator.share)navigator.share({title:c.name,text:data}).catch(()=>{try{navigator.clipboard.writeText(data).then(done,()=>{})}catch(_){}});else{try{navigator.clipboard.writeText(data).then(done,()=>toast('Kopyalanamadı',true))}catch(_){}}break}
     case 'price-list':priceSheet();break;
     case 'plans':paywall(b.dataset.r?{reason:b.dataset.r}:{});break;
+    case 'go-tab':ui.tab=b.dataset.tab||'takvim';ui.confirm=null;ui.lim=100;try{localStorage.setItem(KEY+'-tab',ui.tab)}catch(_){}render();window.scrollTo(0,0);break;
     case 'ref':refSheet();break;
     case 'rate':{const u=window.NATIVE&&RATE_URL[window.NATIVE.platform];if(u)window.NATIVE.openUrl(u);break}
     case 'ref-share':{const t=refMsg(b.dataset.v);track('ref_share',{m:'share'});if(navigator.share)navigator.share({text:t}).catch(()=>{});else{try{navigator.clipboard.writeText(t).then(()=>toast('Davet mesajı kopyalandı'))}catch(_){}}break}
@@ -5458,10 +5493,13 @@ function cloudBoot(){
     CL.uid=u.uid;CL.email=u.email;app.innerHTML=`<div class="empty" style="padding-top:30vh">${I.cal}Kayıtlar yükleniyor…</div>`;
     try{await cloudLoad()}catch(e){console.warn(e);app.innerHTML=`<div class="empty" style="padding-top:30vh">${I.alert}Kayıtlar yüklenemedi. Bağlantını kontrol edip sayfayı yenile.</div>`;return}
     obApply();
-    if(!S.profile.startedAt){S.profile.startedAt=TODAY;save()}
+    if(!S.profile.startedAt){S.profile.startedAt=TODAY;save();
+      /* Meta standart kayıt olayı: hesabın ilk açılışında bir kez (startedAt bulutta tutulur) */
+      try{const M=window.NATIVE&&window.NATIVE.meta;if(M&&!PUBLIC_MODE)M.log('fb_mobile_complete_registration',{fb_registration_method:'tsb',p:BILL_PLAT})}catch(_){}}
     applyLogo(S.profile.font);applyTheme(S.profile.theme);refreshUsers();render();
     let fresh=false;try{fresh=localStorage.getItem(OB_KEY+'-new')==='1';localStorage.removeItem(OB_KEY+'-new')}catch(_){}
-    const boot=()=>billingBoot(u.uid).then(refAfterLogin).then(()=>{if(fresh&&BILL_ON&&!tier()&&NP()&&!BL.el)paywall({first:true})}).catch(()=>{});
+    const boot=()=>billingBoot(u.uid).then(refAfterLogin).then(()=>{/* ücretsiz başlangıç: ilk açılışta ödeme ekranı yok; ücretsiz pakette açılış kilitli Kasa sekmesi olmasın */
+      if(freeTier()&&ui.tab==='muhasebe')ui.tab='takvim';if(!document.querySelector('.sheet'))render()}).catch(()=>{});
     if(fresh&&!S.profile.readySeen&&!S.sample&&S.customers.length===0)readyScreen(boot);else boot();
     clPushRegister(false);trackFlush();
     if(!CL.slug)cloudPublishProfile().catch(()=>{});
@@ -5470,8 +5508,8 @@ function cloudBoot(){
 }
 
 /* ---------- Herkese açık sayfalar: /<slug> talep formu, /t/<token> teklif ---------- */
-function pubMessage(title,text){app.innerHTML='';const el=document.createElement('div');el.className='pubform';el.dataset.lang=LANG;
-  el.innerHTML=`<div class="pub-scroll"><div class="pub-in"><div class="pub-done">${I.alert}<h1>${title}</h1>${text?`<p class="muted">${text}</p>`:''}</div>${pubFoot()}</div></div>`;document.body.appendChild(el)}
+function pubMessage(title,text,ok){app.innerHTML='';const el=document.createElement('div');el.className='pubform';el.dataset.lang=LANG;
+  el.innerHTML=`<div class="pub-scroll"><div class="pub-in"><div class="pub-done">${ok?I.check:I.alert}<h1>${title}</h1>${text?`<p class="muted">${text}</p>`:''}</div>${pubFoot()}</div></div>`;document.body.appendChild(el)}
 async function publicBoot(){
   document.querySelector('nav.tabs').hidden=true;app.innerHTML='';
   if(window.CLOUD_CONFIG&&!FB.ready)FB.init(window.CLOUD_CONFIG);
@@ -5487,7 +5525,16 @@ async function publicBoot(){
       if(o.status==='expired'||Date.now()>o.expiresAt)return pubMessage('Teklifin süresi doldu','Yeni bir teklif için sanatçıyla iletişime geç.');
       const r={id:token,name:o.firstName||'',desc:o.desc,kind:o.kind,color:o.color,size:o.size,zones:o.zones||[],times:o.times||[],prefDate:o.prefDate||'',lang:o.lang,images:[],quote:{...o.quote,slots:o.slots||[]}};
       return quotePage(r,{live:true,token,offer:o})}
-    if(!slug)return pubMessage('Sayfa bulunamadı','');
+    if(!slug){
+      /* Kök adres (odenaverse.com/tsb/): Supabase e-posta bağlantıları (onay, e-posta değişikliği) buraya döner */
+      const h=new URLSearchParams(location.hash.slice(1));
+      if(h.get('error')||h.get('error_description')||qs.get('error')||qs.get('error_description'))
+        return pubMessage('Bağlantı geçersiz','Bu bağlantı geçersiz ya da süresi dolmuş. Uygulamaya giriş yaparak yenisini isteyebilirsin.');
+      if(h.get('access_token')||h.get('type')||qs.get('code')){
+        try{history.replaceState(null,'',location.pathname)}catch(_){}
+        return pubMessage('Hesabın onaylandı','Uygulamaya dönüp e-posta adresin ve şifrenle giriş yapabilirsin.',true)}
+      const pl=LANG==='tr'?'tr':LANG==='de'?'de':'en';
+      return pubMessage(pl==='tr'?'Dövme Stüdyosu Defteri':'Tattoo Studio Books',`<a href="https://odenaverse.com/${pl}/tattoostudiobooks">Uygulamayı incele</a>`)}
     const p=await FB.db.get('slugs/'+slug.toLowerCase());
     if(!p)return pubMessage('Sanatçı bulunamadı','Link hatalı olabilir. Sanatçıdan linki tekrar iste.');
     S.profile={name:p.name||'',studio:p.studio||'',pnote:p.pnote||'',pierce:p.pierce===true,prices:p.prices||{},promo:p.promo||{on:true,n:5}};
